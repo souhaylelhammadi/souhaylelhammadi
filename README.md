@@ -95,16 +95,6 @@ I enjoy working across the entire development lifecycle — from **data collecti
 
 ## ⭐ Featured Projects
 
-### 🤖 SkillTwin — AI Career Digital Twin
-
-AI-powered platform designed to help users understand their skills, identify gaps and explore career opportunities.
-
-**Tech:** `AI` `Python` `LLMs` `React` `TypeScript`
-
-🔗 [View Project](https://github.com/souhaylelhammadi/skilltwin)
-
----
-
 ### 🛡️ ChequeGuard
 
 AI-powered cheque fraud detection system combining computer vision and machine learning techniques.
@@ -113,13 +103,6 @@ AI-powered cheque fraud detection system combining computer vision and machine l
 
 ---
 
-### 💳 TransFlow
-
-Digital platform focused on managing and monitoring international payment workflows.
-
-**Tech:** `Data Analytics` `Backend` `Database` `Financial Systems`
-
----
 
 ### 📊 Data & BI Projects
 
